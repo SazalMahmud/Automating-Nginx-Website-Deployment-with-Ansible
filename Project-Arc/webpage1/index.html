@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Inventory Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f9f9f9;
+            margin: 0;
+            padding: 20px;
+        }
+        h1 {
+            color: #007BFF;
+            text-align: center;
+        }
+        .inventory-table {
+            width: 80%;
+            margin: 20px auto;
+            border-collapse: collapse;
+        }
+        .inventory-table th, .inventory-table td {
+            border: 1px solid #ccc;
+            padding: 10px;
+            text-align: left;
+        }
+        .inventory-table th {
+            background-color: #007BFF;
+            color: #fff;
+        }
+        .inventory-table tr:nth-child(even) {
+            background-color: #f0f0f0;
+        }
+        .btn {
+            display: block;
+            width: 120px;
+            margin: 20px auto;
+            padding: 10px;
+            background-color: #007BFF;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .btn:hover {
+            background-color: #0056b3;
+        }
+        input[type="text"] {
+            padding: 5px;
+            width: 90%;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Inventory Management</h1>
+
+    <table class="inventory-table">
+        <tr>
+            <th>Select</th>
+            <th>Item Name</th>
+            <th>Quantity</th>
+        </tr>
+        <tr>
+            <td><input type="checkbox" name="item1"></td>
+            <td>Server 1</td>
+            <td><input type="text" value="10"></td>
+        </tr>
+        <tr>
+            <td><input type="checkbox" name="item2"></td>
+            <td>Server 2</td>
+            <td><input type="text" value="5"></td>
+        </tr>
+        <tr>
+            <td><input type="checkbox" name="item3"></td>
+            <td>Webpage1</td>
+            <td><input type="text" value="20"></td>
+        </tr>
+        <tr>
+            <td><input type="checkbox" name="item4"></td>
+            <td>Webpage2</td>
+            <td><input type="text" value="15"></td>
+        </tr>
+    </table>
+
+    <button class="btn">Update Inventory</button>
+
+</body>
+</html>
